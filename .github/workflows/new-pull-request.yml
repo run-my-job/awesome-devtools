@@ -6,7 +6,7 @@ on:
 
 jobs:
   new-pull-request:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: AwesomeDevtoolsBot
     steps:
       - uses: actions/checkout@v3
